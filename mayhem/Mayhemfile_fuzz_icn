@@ -1,0 +1,7 @@
+project: savantenvs/fheroes2
+target: fuzz-icn
+
+cmds:
+  - cmd: /mayhem/fuzz_icn
+    libfuzzer: true
+    timeout: 5

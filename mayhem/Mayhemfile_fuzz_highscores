@@ -1,0 +1,7 @@
+project: savantenvs/fheroes2
+target: fuzz-highscores
+
+cmds:
+  - cmd: /mayhem/fuzz_highscores
+    libfuzzer: true
+    timeout: 5

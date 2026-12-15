@@ -1,0 +1,7 @@
+project: savantenvs/fheroes2
+target: fuzz-xmi
+
+cmds:
+  - cmd: /mayhem/fuzz_xmi
+    libfuzzer: true
+    timeout: 5

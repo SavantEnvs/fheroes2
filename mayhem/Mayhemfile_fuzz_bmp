@@ -1,0 +1,7 @@
+project: savantenvs/fheroes2
+target: fuzz-bmp
+
+cmds:
+  - cmd: /mayhem/fuzz_bmp
+    libfuzzer: true
+    timeout: 5

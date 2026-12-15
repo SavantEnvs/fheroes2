@@ -1,0 +1,7 @@
+project: savantenvs/fheroes2
+target: fuzz-agg
+
+cmds:
+  - cmd: /mayhem/fuzz_agg
+    libfuzzer: true
+    timeout: 5
